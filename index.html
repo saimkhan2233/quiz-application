@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="registration-card" class="card">
+            <h2>Create Account</h2>
+            <form id="reg-form">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Start Quiz</button>
+            </form>
+        </div>
+
+        <div id="quiz-card" class="card hidden">
+            <div class="quiz-header">
+                <span id="question-number">Question 1/15</span>
+                <span id="score">Score: 0</span>
+            </div>
+            <h3 id="question-text">Question text goes here?</h3>
+            <div id="options-container"></div>
+            <button id="next-btn" class="hidden">Next Question</button>
+        </div>
+
+        <div id="result-card" class="card hidden">
+            <h2>Quiz Completed!</h2>
+            <p id="user-welcome"></p>
+            <p id="final-score"></p>
+            <button onclick="location.reload()">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
